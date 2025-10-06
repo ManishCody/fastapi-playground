@@ -1,0 +1,8 @@
+id,name,price,brand,category,description,rating
+1,Laptop,70000.0,Dell,Electronics,A high-performance laptop,4.5
+2,Smartphone,30000.0,Samsung,Electronics,A latest model smartphone,4.7
+3,Headphones,5000.0,Sony,Electronics,Noise-cancelling headphones,4.3
+4,Coffee Maker,8000.0,Philips,Home Appliances,Automatic coffee maker,4.0
+5,Blender,6000.0,LG,Home Appliances,High-speed blender,4.2
+6,Running Shoes,4000.0,Nike,Footwear,Comfortable running shoes,4.6
+10,string,0.0,string,string,string,0.0
